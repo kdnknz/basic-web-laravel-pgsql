@@ -1,0 +1,5 @@
+php83 artisan cache:clear  # Menghapus cache aplikasi lama
+php83 artisan config:cache # Menggabungkan semua konfigurasi agar lebih cepat
+php83 artisan route:cache  # Meng-cache semua route agar lebih cepat diakses
+php83 artisan view:cache   # Mengkompilasi semua Blade template agar lebih cepat di-load
+php83 artisan event:cache  # Meng-cache semua event dan listener (jika ada)
